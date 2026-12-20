@@ -1,4 +1,4 @@
-# Cybersecurity Daily Learning Log
+
 
 ## Day 1 — Linux Fundamentals
 **Date:** 10 December 2026
