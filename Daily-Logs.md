@@ -1,35 +1,34 @@
+---
 
-
-## Day 1 — Linux Fundamentals
-**Date:** 10 December 2026
+## Day 9 — Nmap NSE Scripts
+**Date:** 21 December 2026
 
 ### Today's Focus
-Introduction to Linux and Kali Linux.
+Advanced service enumeration using Nmap Scripting Engine (NSE).
 
 ### What I Learned
-- Introduction to Linux.
-- What Kali Linux is and why it is used.
-- Difference between terminal and graphical interface.
-- Basic Linux commands.
-- Basic directory navigation.
+- Introduction to Nmap NSE scripts.
+- HTTP title detection.
+- HTTP header enumeration.
+- HTTP methods detection.
+- Understanding NSE script results.
 
 ### Commands Practised
-- pwd
-- whoami
-- hostname
-- uname -a
-- ls
-- ls -la
-- clear
-- cd ~
+- nmap --script-help default
+- nmap -p 8000 --script http-title 127.0.0.1
+- nmap -p 8000 --script http-headers 127.0.0.1
+- nmap -p 8000 --script http-methods 127.0.0.1
 
 ### Practical Work
-- Practised basic commands in Kali Linux.
-- Created my cybersecurity workspace.
-- Organised folders for labs, reports, projects and notes.
+- Started a local Python HTTP server.
+- Identified the webpage title.
+- Retrieved HTTP response headers.
+- Identified supported HTTP methods: GET and HEAD.
+- Saved screenshots and documented results.
 
 ### Key Takeaway
-Linux fundamentals are an important foundation for penetration testing and cybersecurity.
+Nmap NSE scripts help automate detailed service enumeration and gather useful information about web services.
 
 ### Next Topic
-Linux filesystem and directory navigation.
+Web application security fundamentals.
+
