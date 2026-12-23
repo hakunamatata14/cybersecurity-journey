@@ -1,34 +1,32 @@
 ---
 
-## Day 9 — Nmap NSE Scripts
-**Date:** 21 December 2026
+## Day 10 — Web Application Security Fundamentals
+**Date:** 23 December 2026
 
 ### Today's Focus
-Advanced service enumeration using Nmap Scripting Engine (NSE).
+Understanding HTTP requests, responses, methods and status codes.
 
 ### What I Learned
-- Introduction to Nmap NSE scripts.
-- HTTP title detection.
-- HTTP header enumeration.
-- HTTP methods detection.
-- Understanding NSE script results.
+- HTTP request and response structure.
+- GET, POST and HEAD methods.
+- Request headers and request body.
+- Response headers and response body.
+- Common HTTP status codes.
 
 ### Commands Practised
-- nmap --script-help default
-- nmap -p 8000 --script http-title 127.0.0.1
-- nmap -p 8000 --script http-headers 127.0.0.1
-- nmap -p 8000 --script http-methods 127.0.0.1
+- curl -v --proxy
+- curl -i --proxy
+- curl -I --proxy
 
 ### Practical Work
-- Started a local Python HTTP server.
-- Identified the webpage title.
-- Retrieved HTTP response headers.
-- Identified supported HTTP methods: GET and HEAD.
+- Created a local Python HTTP server.
+- Used Burp Suite as an intercepting proxy.
+- Inspected GET, POST and HEAD requests.
+- Observed 200 OK, 404 Not Found and 501 Unsupported Method responses.
 - Saved screenshots and documented results.
 
 ### Key Takeaway
-Nmap NSE scripts help automate detailed service enumeration and gather useful information about web services.
+Understanding HTTP requests and responses is essential for web application security testing.
 
 ### Next Topic
-Web application security fundamentals.
-
+Web application security testing fundamentals.
