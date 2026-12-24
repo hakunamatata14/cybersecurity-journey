@@ -1,32 +1,32 @@
 ---
 
-## Day 10 — Web Application Security Fundamentals
-**Date:** 23 December 2026
+## Day 11 — Web Application Reconnaissance
+**Date:** 24 December 2026
 
 ### Today's Focus
-Understanding HTTP requests, responses, methods and status codes.
+Web application reconnaissance and information gathering.
 
 ### What I Learned
-- HTTP request and response structure.
-- GET, POST and HEAD methods.
-- Request headers and request body.
-- Response headers and response body.
-- Common HTTP status codes.
+- Technology detection using WhatWeb.
+- Directory enumeration using Gobuster.
+- Understanding robots.txt and sitemap.xml.
+- Identifying HTTP status codes.
+- Basic web server fingerprinting.
 
 ### Commands Practised
-- curl -v --proxy
-- curl -i --proxy
-- curl -I --proxy
+- whatweb http://127.0.0.1:8000
+- gobuster dir -u http://127.0.0.1:8000 -w /usr/share/wordlists/dirb/common.txt
+- curl -i http://127.0.0.1:8000/robots.txt
+- curl -i http://127.0.0.1:8000/sitemap.xml
 
 ### Practical Work
-- Created a local Python HTTP server.
-- Used Burp Suite as an intercepting proxy.
-- Inspected GET, POST and HEAD requests.
-- Observed 200 OK, 404 Not Found and 501 Unsupported Method responses.
-- Saved screenshots and documented results.
+- Identified Python HTTP server using WhatWeb.
+- Discovered index.html using Gobuster.
+- Checked robots.txt and sitemap.xml.
+- Saved screenshots and documented findings.
 
 ### Key Takeaway
-Understanding HTTP requests and responses is essential for web application security testing.
+Reconnaissance helps security testers understand a web application's technologies and exposed resources before vulnerability assessment.
 
 ### Next Topic
-Web application security testing fundamentals.
+Introduction to web application vulnerabilities.
