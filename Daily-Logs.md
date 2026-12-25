@@ -30,3 +30,15 @@ Reconnaissance helps security testers understand a web application's technologie
 
 ### Next Topic
 Introduction to web application vulnerabilities.
+
+
+## Day 12 – Web Application Vulnerability Assessment
+**Date:** 25 December 2026
+
+- Installed and configured Docker on Kali Linux.
+- Deployed OWASP Juice Shop locally.
+- Verified the application using curl (HTTP 200 OK).
+- Practised basic SQL Injection input testing.
+- Practised basic XSS input testing.
+- Documented observations and saved screenshots.
+- No SQL Injection or XSS vulnerability confirmed in the tests performed.
