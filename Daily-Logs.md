@@ -1,44 +1,34 @@
----
+## Day 16 – Authentication and Session Management
 
-## Day 11 — Web Application Reconnaissance
-**Date:** 24 December 2026
+**Status:** Completed
 
-### Today's Focus
-Web application reconnaissance and information gathering.
+**Topics Covered:**
+- Authentication vs Authorization
+- Login request and response analysis
+- JWT structure and RS256 algorithm
+- JWT payload decoding using Python
+- JWT security claims
+- Session management
+- Session invalidation testing
 
-### What I Learned
-- Technology detection using WhatWeb.
-- Directory enumeration using Gobuster.
-- Understanding robots.txt and sitemap.xml.
-- Identifying HTTP status codes.
-- Basic web server fingerprinting.
+**Tools Used:**
+- Kali Linux
+- OWASP Juice Shop
+- Burp Suite Community Edition
+- Firefox
+- Python 3
 
-### Commands Practised
-- whatweb http://127.0.0.1:8000
-- gobuster dir -u http://127.0.0.1:8000 -w /usr/share/wordlists/dirb/common.txt
-- curl -i http://127.0.0.1:8000/robots.txt
-- curl -i http://127.0.0.1:8000/sitemap.xml
+**Practical Work:**
+- Captured failed and successful login requests.
+- Analysed HTTP 401 and HTTP 200 responses.
+- Decoded JWT locally using Python.
+- Identified sensitive fields in JWT payload.
+- Checked for JWT expiration claim.
+- Tested an authenticated request before and after logout.
 
-### Practical Work
-- Identified Python HTTP server using WhatWeb.
-- Discovered index.html using Gobuster.
-- Checked robots.txt and sitemap.xml.
-- Saved screenshots and documented findings.
+**Key Learning:**
+Learned how JWT authentication works, how to inspect token claims, and how to test session behavior after logout.
 
-### Key Takeaway
-Reconnaissance helps security testers understand a web application's technologies and exposed resources before vulnerability assessment.
+**Repository:** `Labs/Day-16-Authentication-and-Session-Management/`
 
-### Next Topic
-Introduction to web application vulnerabilities.
-
-
-## Day 12 – Web Application Vulnerability Assessment
-**Date:** 25 December 2026
-
-- Installed and configured Docker on Kali Linux.
-- Deployed OWASP Juice Shop locally.
-- Verified the application using curl (HTTP 200 OK).
-- Practised basic SQL Injection input testing.
-- Practised basic XSS input testing.
-- Documented observations and saved screenshots.
-- No SQL Injection or XSS vulnerability confirmed in the tests performed.
+**Result:** Completed practical authentication and session management testing.
