@@ -1,34 +1,27 @@
-## Day 16 – Authentication and Session Management
-
-**Status:** Completed
+## Day 17 – Broken Access Control and IDOR
 
 **Topics Covered:**
 - Authentication vs Authorization
-- Login request and response analysis
-- JWT structure and RS256 algorithm
-- JWT payload decoding using Python
-- JWT security claims
-- Session management
-- Session invalidation testing
-
-**Tools Used:**
-- Kali Linux
-- OWASP Juice Shop
-- Burp Suite Community Edition
-- Firefox
-- Python 3
+- Broken Access Control
+- Insecure Direct Object Reference (IDOR)
+- Horizontal Privilege Escalation
+- Resource Ownership Validation
+- Burp Suite Repeater
 
 **Practical Work:**
-- Captured failed and successful login requests.
-- Analysed HTTP 401 and HTTP 200 responses.
-- Decoded JWT locally using Python.
-- Identified sensitive fields in JWT payload.
-- Checked for JWT expiration claim.
-- Tested an authenticated request before and after logout.
+- Captured authenticated basket API request.
+- Tested own basket access.
+- Manipulated basket IDs using Burp Repeater.
+- Compared authenticated user ID 26 with basket owner ID 1.
+- Retrieved another user's basket data.
+- Repeated the request to confirm consistent behavior.
 
-**Key Learning:**
-Learned how JWT authentication works, how to inspect token claims, and how to test session behavior after logout.
+**Finding:**
+- Potential IDOR vulnerability in `GET /rest/basket/:id`.
+- HTTP 200 OK returned another user's basket information.
+- Recommended server-side ownership validation.
 
-**Repository:** `Labs/Day-16-Authentication-and-Session-Management/`
+**Evidence:**
+- `Labs/Day-17-Broken-Access-Control-and-IDOR/screenshots/01-idor-cross-user-access.png`
 
-**Result:** Completed practical authentication and session management testing.
+**Status:** Completed
