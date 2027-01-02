@@ -1,28 +1,31 @@
-## Day 18 – SQL Injection Fundamentals
+## Day 19 – Cross-Site Scripting (XSS) Fundamentals
 
 **Topics Covered:**
-- SQL Injection (SQLi)
-- Boolean-based SQL Injection
-- Authentication Bypass
-- SQL Query Manipulation
-- Parameterized Queries
-- Burp Suite Repeater
+- Cross-Site Scripting (XSS)
+- DOM-based XSS
+- HTML Injection
+- Angular innerHTML Binding
+- Angular DomSanitizer
+- Unsafe HTML Rendering
 
 **Practical Work:**
-- Captured the Juice Shop login API request.
-- Tested normal customer authentication.
-- Modified the email parameter with a SQL injection payload.
-- Compared normal and injected authentication responses.
-- Observed administrator authentication through the injected request.
+- Identified the Juice Shop product search parameter `q`.
+- Inspected the `/rest/products/search` endpoint using Burp Suite.
+- Examined the `#searchValue` element using Firefox Inspector.
+- Identified `bypassSecurityTrustHtml()` in the frontend source.
+- Confirmed HTML injection through DOM inspection.
+- Demonstrated JavaScript execution using a harmless browser alert in the local lab.
 
 **Finding:**
-- SQL Injection authentication bypass in `POST /rest/user/login`.
-- Normal login returned customer ID 26.
-- Injected login returned administrator ID 1.
-- Recommended parameterized SQL queries.
+- DOM-based XSS through unsafe HTML rendering.
+- Affected component: Product Search Results.
+- Affected parameter: `q`.
+- JavaScript execution successfully demonstrated.
+- Recommended removing unsafe trust bypasses and rendering untrusted input as text.
 
 **Evidence:**
-- `Labs/Day-18-SQL-Injection-Fundamentals/screenshots/01-normal-login.png`
-- `Labs/Day-18-SQL-Injection-Fundamentals/screenshots/02-sqli-login-bypass.png`
+- `Labs/Day-19-XSS-Fundamentals/screenshots/01-html-injection.png`
+- `Labs/Day-19-XSS-Fundamentals/screenshots/02-unsafe-innerhtml-source.png`
+- `Labs/Day-19-XSS-Fundamentals/screenshots/03-xss-alert-execution.png`
 
 **Status:** Completed
